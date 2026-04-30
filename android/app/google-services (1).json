@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "75504775599",
+    "project_id": "unisphere-8418a",
+    "storage_bucket": "unisphere-8418a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:75504775599:android:4351ae2098b717ab717f5a",
+        "android_client_info": {
+          "package_name": "com.example.unisphere_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCC28Fw78gKnbKf3LBSSX16l6tUsyYgJvE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
